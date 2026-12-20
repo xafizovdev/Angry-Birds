@@ -1,8 +1,8 @@
-# Qanot
+# Angry Birds
 
 **[O‘yinni ochish](https://xafizovdev.github.io/Angry-Birds/)** · [Play in your browser](https://xafizovdev.github.io/Angry-Birds/)
 
-Qanot is a browser game with eight levels and five birds. Enable the camera, pinch your thumb and index finger, pull back and release. Pinch again during flight to activate the bird’s ability. Mouse and touch controls work without camera access.
+Angry Birds is a browser game with eight levels and five birds. Enable the camera, pinch your thumb and index finger, pull back and release. Pinch again during flight to activate the bird’s ability. Mouse and touch controls work without camera access.
 
 ## Tez boshlash
 
