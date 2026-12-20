@@ -1,0 +1,35 @@
+{
+  "name": "hand-slingshot",
+  "version": "2.0.0",
+  "description": "An original slingshot game controlled with webcam hand tracking — MediaPipe Hands + Matter.js, vanilla ES modules, Vite.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 8123",
+    "build": "vite build",
+    "postinstall": "node scripts/vendor-mediapipe.mjs",
+    "vendor": "node scripts/vendor-mediapipe.mjs",
+    "preview": "vite preview --port 8123",
+    "portable": "npm run build && node scripts/portable.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "mediapipe",
+    "hand-tracking",
+    "computer-vision",
+    "game",
+    "matter-js",
+    "webcam"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/lilita-one": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "@mediapipe/hands": "^0.4.1675469240",
+    "matter-js": "^0.19.0"
+  }
+}
